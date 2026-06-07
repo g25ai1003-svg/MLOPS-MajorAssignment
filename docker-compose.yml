@@ -5,7 +5,7 @@ services:
     # build:
     #   context: .
     #   dockerfile: Dockerfile
-    image: rahulcivildp/olivetti-face-app:0.1
+    image: adidba/olivetti-face-app:0.2
     container_name: olivetti-face-app
     ports:
       - "5000:5000"
